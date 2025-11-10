@@ -1,0 +1,18 @@
+timestamp,role,company,content
+2025-11-10 10:23:45,user,PTCL,hi
+2025-11-10 10:29:14,user,Careem,hi
+2025-11-10 10:31:37,user,mata.ai,hwo are you doing 
+2025-11-10 10:31:40,assistant,mata.ai,"I'm doing well, thank you! How can I assist you with Meta AI today?"
+2025-11-10 10:32:25,user,mata.ai,mata.ai kis na bana he hai ?
+2025-11-10 10:32:27,assistant,mata.ai,meta.ai کو Meta نے بنایا ہے۔
+2025-11-10 10:33:59,user,mata.ai,How is Meta AI different from ChatGPT?
+2025-11-10 10:34:01,assistant,mata.ai,"Meta AI, built on Meta's own models, offers free AI image generation alongside answering questions and getting things done. ChatGPT is primarily known for its conversational text generation and understanding capabilities."
+2025-11-10 10:35:40,user,YouTube ,your name ?
+2025-11-10 10:37:05,user,YouTube ,hi
+2025-11-10 10:37:07,assistant,YouTube ,Hi! I'm the official YouTube chatbot. How can I help you today?
+2025-11-10 10:37:21,user,YouTube ,ap ko q bana ha ?
+2025-11-10 10:37:24,assistant,YouTube ,میں YouTube کے بارے میں آپ کے سوالات کا جواب دینے اور آپ کی رہنمائی کے لیے بنایا گیا ہوں۔
+2025-11-10 10:51:45,user,kaggle,What is Kaggle?
+2025-11-10 10:51:47,assistant,kaggle,"Kaggle is the world’s largest data science community, providing powerful tools and resources to help you achieve your data science goals."
+2025-11-10 11:11:12,user,Wikipedia ,what is AI ?
+2025-11-10 11:11:14,assistant,Wikipedia ,"AI (Artificial Intelligence) refers to the simulation of human intelligence in machines programmed to think like humans and mimic their actions. It can perform tasks like learning, problem-solving, and understanding language."
